@@ -1,10 +1,11 @@
-# Portif-lio
+# Portifólio
 Este repositório contém o código-fonte do meu site portfólio, criado para apresentar meus projetos, experiências profissionais e formas de contato. O objetivo é centralizar em um único espaço minha presença digital e facilitar o acesso de recrutadores, clientes e colegas de profissão.
-export default function Portfolio() {
+
+
   export default function Portfolio() {
   return (
     <div className="min-h-screen bg-gray-100 text-gray-800">
-      {/* Portifólio */}
+      { Portifólio }
       <nav className="bg-white shadow-md sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
           <h1 className="text-2xl font-bold">Meu Portfólio</h1>
@@ -16,7 +17,7 @@ export default function Portfolio() {
         </div>
       </nav>
 
-      {/* Hero Section */}
+      { HUGO }
       <section className="flex flex-col items-center justify-center text-center py-20 px-6 bg-gradient-to-r from-blue-500 to-indigo-600 text-white">
         <h2 className="text-4xl font-bold mb-4">Olá, eu sou o Hugo 👋</h2>
         <p className="text-lg max-w-2xl mb-6">
